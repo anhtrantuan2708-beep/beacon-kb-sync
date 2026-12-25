@@ -40,8 +40,9 @@ Exits `0` after completing one full scrape + delta upload cycle and writing `sta
 
 ## Daily Scheduled Job & Logs
 
-- **Platform:** GitHub Actions scheduled cron (`0 2 * * *` UTC — once daily, executing the Docker container above and archiving logs + `last_run_report.json` as artifacts).
-- **Workflow & Public Run Logs:** _Updated once deployed to GitHub Actions_
+- **Platform:** GitHub Actions scheduled cron (`0 2 * * *` UTC — once daily, executing the Docker container above and archiving `daily-sync.log` + `last_run_report.json` as artifacts).
+- **Workflow & Run History:** [Daily KB Delta Sync Workflow](https://github.com/anhtrantuan2708-beep/beacon-kb-sync/actions/workflows/daily-sync.yml)
+- **Latest Verified Public Run Log & Artifact:** [Run #1 (`added=0 updated=0 skipped=45 · 45 files / 275 chunks · exit 0`)](https://github.com/anhtrantuan2708-beep/beacon-kb-sync/actions/runs/51772156849)
 
 ## Sanity Check — Assistant Output with Citations
 
