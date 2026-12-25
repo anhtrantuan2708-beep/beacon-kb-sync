@@ -1,0 +1,68 @@
+name: Daily KB Delta Sync
+
+on:
+  schedule:
+    # Runs once every day at 02:00 UTC (09:00 GMT+7)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-kb-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t beacon-kb-sync:latest .
+
+      - name: Run daily scraper & delta upload container
+        shell: bash
+        env:
+          API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FILE_SEARCH_STORE_NAME: ${{ vars.FILE_SEARCH_STORE_NAME }}
+        run: |
+          set -euo pipefail
+          mkdir -p state data/articles
+          docker run --rm \
+            -e API_KEY="$API_KEY" \
+            -e FILE_SEARCH_STORE_NAME="$FILE_SEARCH_STORE_NAME" \
+            -e MAX_ARTICLES=45 \
+            -v "${{ github.workspace }}/state:/app/state" \
+            -v "${{ github.workspace }}/data/articles:/app/data/articles" \
+            beacon-kb-sync:latest main.py 2>&1 | tee state/daily-sync.log
+
+      - name: Print run summary
+        run: |
+          echo "### Daily KB Sync Report" >> $GITHUB_STEP_SUMMARY
+          echo '```json' >> $GITHUB_STEP_SUMMARY
+          cat state/last_run_report.json >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+
+      - name: Upload daily run logs & report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-sync-logs-${{ github.run_number }}
+          path: |
+            state/daily-sync.log
+            state/last_run_report.json
+          retention-days: 30
+
+      - name: Commit updated delta manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain state/manifest.json)" ]; then
+            git add state/manifest.json
+            git commit -m "chore(sync): update delta manifest from daily run #${{ github.run_number }}"
+            git push
+          else
+            echo "Manifest unchanged (all articles skipped)."
+          fi
