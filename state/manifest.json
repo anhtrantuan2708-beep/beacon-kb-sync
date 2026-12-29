@@ -1,7 +1,7 @@
 {
   "store_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g",
-  "updated_at": "2026-12-28T09:27:04.584285+00:00",
-  "article_count": 45,
+  "updated_at": "2026-12-29T09:14:27.996129+00:00",
+  "article_count": 70,
   "articles": {
     "10159088954387": {
       "article_id": 10159088954387,
@@ -24,6 +24,17 @@
       "chunks": 2,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/showhidedownloadingstatuson-avmvgt205mx6",
       "last_synced_at": "2026-12-24T16:24:07.115164+00:00"
+    },
+    "1500000493782": {
+      "article_id": 1500000493782,
+      "slug": "billing-changing-plans-or-screen-counts",
+      "title": "Billing: Changing Plans or Screen Counts",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
+      "updated_at": "2026-12-28T17:46:41Z",
+      "sha256": "cb179bd7b7ac657d95e75708f935ecd8b60ad0b939a2590810132c77eafb952c",
+      "chunks": 24,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/billingchangingplansorscree-a4z46uerfl9f",
+      "last_synced_at": "2026-12-29T09:13:47.014275+00:00"
     },
     "1500008008981": {
       "article_id": 1500008008981,
@@ -74,11 +85,11 @@
       "slug": "optisigns-getting-started-guide",
       "title": "OptiSigns - Getting Started Guide",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
-      "updated_at": "2026-12-08T23:06:48Z",
-      "sha256": "7fcf203e5627be493a2cd905a1edd7f09f9fee242a3bd7882949ae7f2ae09618",
-      "chunks": 14,
-      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignsgettingstartedguid-stjvq6urswx0",
-      "last_synced_at": "2026-12-24T16:19:06.077333+00:00"
+      "updated_at": "2026-12-28T17:02:22Z",
+      "sha256": "c851207f866fe52c80e45ae45ddbf6ce7d46c89bd930069aeffcfa056349fc57",
+      "chunks": 15,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignsgettingstartedguid-d5xzdtwz1n2y",
+      "last_synced_at": "2026-12-29T09:12:22.616916+00:00"
     },
     "20750060900883": {
       "article_id": 20750060900883,
@@ -101,6 +112,17 @@
       "chunks": 3,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtoaddaqrcodeindesignsusi-v63rtth2r0v2",
       "last_synced_at": "2026-12-24T16:26:51.877062+00:00"
+    },
+    "27458261258387": {
+      "article_id": 27458261258387,
+      "slug": "move-screens-or-devices-from-one-account-to-another",
+      "title": "Move Screens or Devices from One Account to Another",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another",
+      "updated_at": "2026-12-28T17:09:47Z",
+      "sha256": "162dfec6859ff76f485f0f001734e658e2410fd958d8f6f6d9c4633b1fafd600",
+      "chunks": 8,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/movescreensordevicesfromone-rpng5xh9ypi9",
+      "last_synced_at": "2026-12-29T09:14:07.814838+00:00"
     },
     "28295074995859": {
       "article_id": 28295074995859,
@@ -135,6 +157,50 @@
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtoorderapreconfiguredopt-gah053mivv53",
       "last_synced_at": "2026-12-24T16:26:41.015085+00:00"
     },
+    "33940834613139": {
+      "article_id": 33940834613139,
+      "slug": "what-do-i-get-with-an-optisigns-free-plan",
+      "title": "What Do I Get With an OptiSigns Free Plan?",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
+      "updated_at": "2026-12-28T17:46:44Z",
+      "sha256": "07bbf5588c8baa587271b5b298c730d600bbfeb9de137d30d0a50c4eb633efd2",
+      "chunks": 16,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/whatdoigetwithanoptisignsfr-0ksem0j5662h",
+      "last_synced_at": "2026-12-29T09:13:42.645707+00:00"
+    },
+    "35577511423635": {
+      "article_id": 35577511423635,
+      "slug": "optisigns-pro-player-advanced-features",
+      "title": "OptiSigns Pro Player Advanced Features",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
+      "updated_at": "2026-12-28T22:09:03Z",
+      "sha256": "1cd94f41a282e6a3d1360a9eff8111e223ee0fa04027265bee2f0f6ba8a038ef",
+      "chunks": 16,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignsproplayeradvancedf-apiqt3kc54di",
+      "last_synced_at": "2026-12-29T09:12:40.565977+00:00"
+    },
+    "35626165056787": {
+      "article_id": 35626165056787,
+      "slug": "how-to-contact-optisigns-support",
+      "title": "How to Contact OptiSigns Support",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
+      "updated_at": "2026-12-28T17:11:07Z",
+      "sha256": "05daa030da22c1bc06cebf4fe5cd732decba4c06ae0ce3a92677bdfcd100a35a",
+      "chunks": 2,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtocontactoptisignssuppor-7plg1lccfdg8",
+      "last_synced_at": "2026-12-29T09:13:55.554060+00:00"
+    },
+    "360016374813": {
+      "article_id": 360016374813,
+      "slug": "set-up-add-or-unpair-a-screen",
+      "title": "Set Up, Add, or Unpair a Screen",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen",
+      "updated_at": "2026-12-28T17:46:46Z",
+      "sha256": "7c1734d1146c3a4e811e71b490970a6b03dc4e3be6a6be40407a46d7513a2b0d",
+      "chunks": 21,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/setupaddorunpairascreenmd-eujpy14zlp91",
+      "last_synced_at": "2026-12-29T09:13:38.191487+00:00"
+    },
     "360016375153": {
       "article_id": 360016375153,
       "slug": "assign-content-to-your-screens",
@@ -157,16 +223,27 @@
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtousethewebsiteappanddis-9chqt3psp1h8",
       "last_synced_at": "2026-12-24T16:26:29.561187+00:00"
     },
+    "360016981853": {
+      "article_id": 360016981853,
+      "slug": "creating-and-using-schedules-with-optisigns",
+      "title": "Creating and Using Schedules with OptiSigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
+      "updated_at": "2026-12-28T17:46:48Z",
+      "sha256": "8490abc11bec77384954928295c64f90fbddec36bea05360b24eaba54765f4a3",
+      "chunks": 28,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/creatingandusingscheduleswi-ip82xi5q05gc",
+      "last_synced_at": "2026-12-29T09:13:33.609832+00:00"
+    },
     "360016990233": {
       "article_id": 360016990233,
       "slug": "multi-users-invite-your-team-members-to-your-account",
       "title": "Multi-users: Invite your team members to your account",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
-      "updated_at": "2026-12-17T20:43:49Z",
-      "sha256": "4bcb57bdb938e72b5542de6dd06137f2d91862c45cf106cf26d71394b3d03d04",
-      "chunks": 2,
-      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/multiusersinviteyourteammem-qiz96zeph5hx",
-      "last_synced_at": "2026-12-24T16:22:40.149705+00:00"
+      "updated_at": "2026-12-28T17:03:02Z",
+      "sha256": "7c0a68fb3dc67a4530bd51b0459b5b0dcd35aa54d8e2153ada46c80d7dd25bb5",
+      "chunks": 3,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/multiusersinviteyourteammem-cms1lyqsdds2",
+      "last_synced_at": "2026-12-29T09:14:13.151138+00:00"
     },
     "360021855653": {
       "article_id": 360021855653,
@@ -178,6 +255,39 @@
       "chunks": 9,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/whathardwareanddevicesaresu-vq7cwdgs7ojd",
       "last_synced_at": "2026-12-24T16:19:37.723714+00:00"
+    },
+    "360024859713": {
+      "article_id": 360024859713,
+      "slug": "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns",
+      "title": "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
+      "updated_at": "2026-12-28T18:19:51Z",
+      "sha256": "fad7fec35c0bb426622edde1b1a8451da5120048a61c85a05281d4359f64da26",
+      "chunks": 40,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtodisplaymicrosoftpowerb-7f2tgdnxh1n0",
+      "last_synced_at": "2026-12-29T09:13:15.965377+00:00"
+    },
+    "360034883113": {
+      "article_id": 360034883113,
+      "slug": "working-with-teams-and-security-levels",
+      "title": "Working with Teams and Security Levels",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
+      "updated_at": "2026-12-28T16:27:26Z",
+      "sha256": "625bc480542909659b24334262a03caddcc6fcf77be2fff6b9323978c0a0a2e2",
+      "chunks": 9,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/workingwithteamsandsecurity-6y4mish1c6qz",
+      "last_synced_at": "2026-12-29T09:14:27.934508+00:00"
+    },
+    "360037391854": {
+      "article_id": 360037391854,
+      "slug": "how-to-display-content-from-websites-that-require-a-login",
+      "title": "How to Display Content From Websites That Require a Login",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
+      "updated_at": "2026-12-28T17:46:24Z",
+      "sha256": "68ff70e0a7f27d188d4ba9df5e36cc714452e17e4dc5c39fa468f02ef884968c",
+      "chunks": 10,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtodisplaycontentfromwebs-f6iguldzq0y3",
+      "last_synced_at": "2026-12-29T09:13:51.135958+00:00"
     },
     "360038769394": {
       "article_id": 360038769394,
@@ -228,11 +338,11 @@
       "slug": "advanced-security-managing-user-roles",
       "title": "Advanced Security: Managing User Roles",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
-      "updated_at": "2026-12-18T17:07:20Z",
-      "sha256": "c9dd2281f80c136c4ef1d27645134581561697a51d6a0493aca444c6a21419b0",
-      "chunks": 9,
-      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/advancedsecuritymanaginguse-6duhd5635sbw",
-      "last_synced_at": "2026-12-24T16:21:02.674322+00:00"
+      "updated_at": "2026-12-28T17:02:25Z",
+      "sha256": "5e0cc8d36d951a4a3412c470d70b9a5b7b12b369e94b339d05aea316240e34d9",
+      "chunks": 10,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/advancedsecuritymanaginguse-hwxoqfkggplq",
+      "last_synced_at": "2026-12-29T09:14:18.394227+00:00"
     },
     "360046859534": {
       "article_id": 360046859534,
@@ -255,6 +365,17 @@
       "chunks": 16,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/whitelistoptisignsipaddress-v4xlm2vkrawx",
       "last_synced_at": "2026-12-24T16:19:48.203329+00:00"
+    },
+    "360048914673": {
+      "article_id": 360048914673,
+      "slug": "edit-screen-what-does-each-option-do",
+      "title": "Edit Screen: What Does Each Option Do?",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
+      "updated_at": "2026-12-28T17:46:51Z",
+      "sha256": "a8143ecfc49d3bab000938980165973e7e4c33fc3216e8e5540beab5256c6c37",
+      "chunks": 15,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/editscreenwhatdoeseachoptio-uqy2kd6ogoz9",
+      "last_synced_at": "2026-12-29T09:13:29.529780+00:00"
     },
     "360049159814": {
       "article_id": 360049159814,
@@ -288,6 +409,28 @@
       "chunks": 16,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtouseyoutubewithoptisign-0nkg3xmqq4pz",
       "last_synced_at": "2026-12-24T16:18:55.097488+00:00"
+    },
+    "360055486554": {
+      "article_id": 360055486554,
+      "slug": "remotely-control-and-command-optisigns-devices",
+      "title": "Remotely Control and Command OptiSigns Devices",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
+      "updated_at": "2026-12-28T22:09:04Z",
+      "sha256": "6dd42cc0abf3c8a76127289b116934ccc7e516a53339ee5ed847f4e532840538",
+      "chunks": 28,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/remotelycontrolandcommandop-t54u8zfr0jlh",
+      "last_synced_at": "2026-12-29T09:12:36.224366+00:00"
+    },
+    "360056090593": {
+      "article_id": 360056090593,
+      "slug": "optisigns-side-menu-options",
+      "title": "OptiSigns Side Menu Options",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360056090593-OptiSigns-Side-Menu-Options",
+      "updated_at": "2026-12-28T22:09:03Z",
+      "sha256": "b377c5ffd60bdb2a2f7ba0c9a3f92e93576908af0fd2d5aefa6452d99f0f4b44",
+      "chunks": 11,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignssidemenuoptionsmd-9g288qral3cl",
+      "last_synced_at": "2026-12-29T09:12:45.210598+00:00"
     },
     "360056655633": {
       "article_id": 360056655633,
@@ -338,11 +481,11 @@
       "slug": "advanced-enforce-sso-login-for-your-account",
       "title": "Advanced: Enforce SSO login for your account",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
-      "updated_at": "2026-12-17T20:43:50Z",
-      "sha256": "6d39aa96eac1c01d24cc959a18df6d652984cd1ba11fab01839aa3ab2a5a0d95",
+      "updated_at": "2026-12-28T17:02:24Z",
+      "sha256": "a8c7031eafc5606684315f60f6da12132b2bb69ea03a935a11a512ac4c99c171",
       "chunks": 6,
-      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/advancedenforcessologinfory-3ceqoj99x4f2",
-      "last_synced_at": "2026-12-24T16:22:17.514567+00:00"
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/advancedenforcessologinfory-s263famagmx7",
+      "last_synced_at": "2026-12-29T09:14:23.572582+00:00"
     },
     "360063693093": {
       "article_id": 360063693093,
@@ -354,6 +497,28 @@
       "chunks": 6,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtouseapprovalworkflowfea-vt3bnctx6yhe",
       "last_synced_at": "2026-12-24T16:25:11.552014+00:00"
+    },
+    "38062664690195": {
+      "article_id": 38062664690195,
+      "slug": "tagging-in-optisigns",
+      "title": "Tagging in OptiSigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
+      "updated_at": "2026-12-28T22:09:04Z",
+      "sha256": "5fa38c565c3abbe4b59e194673c32083df6cbb24e1eb5907b6ea031eaafeb571",
+      "chunks": 14,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/tagginginoptisignsmd-jfrcztcyluf9",
+      "last_synced_at": "2026-12-29T09:12:31.744074+00:00"
+    },
+    "40736654972563": {
+      "article_id": 40736654972563,
+      "slug": "optisigns-pro-promax-player-troubleshooting-guide",
+      "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
+      "updated_at": "2026-12-28T22:09:49Z",
+      "sha256": "c9afb746b224a138e800a8b3fd9e92755f254c3b93a7cd97d99467be71663575",
+      "chunks": 19,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignspropromaxplayertro-8cg7ft8yww55",
+      "last_synced_at": "2026-12-29T09:12:27.338785+00:00"
     },
     "42830652820115": {
       "article_id": 42830652820115,
@@ -399,6 +564,17 @@
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtodeleteyouraccountfromo-cmn4u3cem0ja",
       "last_synced_at": "2026-12-24T16:21:36.173555+00:00"
     },
+    "4404616314515": {
+      "article_id": 4404616314515,
+      "slug": "how-to-change-account-owners",
+      "title": "How to Change Account Owners",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners",
+      "updated_at": "2026-12-28T17:10:52Z",
+      "sha256": "832205eac78ac4ac94ebe6d12d3d9f6f5ee1f897b725222d1645286475dbd665",
+      "chunks": 5,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtochangeaccountownersmd-h413xu8qg1gx",
+      "last_synced_at": "2026-12-29T09:14:03.768070+00:00"
+    },
     "4404827608467": {
       "article_id": 4404827608467,
       "slug": "how-to-unpin-optisigns-app-on-your-managed-android-stick-player",
@@ -432,6 +608,28 @@
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/graphqlapitutorialpairandas-mdto8xcuj0sk",
       "last_synced_at": "2026-12-24T16:20:51.464867+00:00"
     },
+    "4414563797139": {
+      "article_id": 4414563797139,
+      "slug": "generate-manage-an-optisigns-api-key",
+      "title": "Generate & Manage an OptiSigns API Key",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key",
+      "updated_at": "2026-12-28T19:53:42Z",
+      "sha256": "5ba41728329eb9aec64f6c10902cbf6e39b4046fe780b0c181b22ffe09cb849e",
+      "chunks": 5,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/generatemanageanoptisignsap-9fzo83u3pcyx",
+      "last_synced_at": "2026-12-29T09:13:11.168042+00:00"
+    },
+    "4414563863827": {
+      "article_id": 4414563863827,
+      "slug": "get-started-with-optisigns-api",
+      "title": "Get Started with OptiSigns API",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started-with-OptiSigns-API",
+      "updated_at": "2026-12-28T19:53:43Z",
+      "sha256": "f0b241fc65e6b208804ee309f6b0f84de3bff0261c9f91112889399cbffce994",
+      "chunks": 5,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/getstartedwithoptisignsapim-0f7k4grxbsd6",
+      "last_synced_at": "2026-12-29T09:13:06.879566+00:00"
+    },
     "4472060158355": {
       "article_id": 4472060158355,
       "slug": "how-to-get-the-list-of-playlists-where-the-asset-is-used",
@@ -453,6 +651,83 @@
       "chunks": 9,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtousetheyoutubedashboard-mddewmggikif",
       "last_synced_at": "2026-12-24T16:19:27.880400+00:00"
+    },
+    "53497007807251": {
+      "article_id": 53497007807251,
+      "slug": "device-management-and-mass-provisioning",
+      "title": "Device Management and Mass Provisioning",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
+      "updated_at": "2026-12-28T22:04:49Z",
+      "sha256": "17d613dd7f639ebf2eece79c9413eb126a6da476d1bdd0291374e1fa3430181c",
+      "chunks": 18,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/devicemanagementandmassprov-3hl36y49oo8n",
+      "last_synced_at": "2026-12-29T09:12:49.659373+00:00"
+    },
+    "55447693635731": {
+      "article_id": 55447693635731,
+      "slug": "how-to-display-grafana-dashboards-on-optisigns",
+      "title": "How to Display Grafana Dashboards on OptiSigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
+      "updated_at": "2026-12-28T18:19:10Z",
+      "sha256": "9da13757859195df589fb7e48e587860287bd8fbee6994cd953b36cca03b7669",
+      "chunks": 34,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtodisplaygrafanadashboar-34nnfuormkcj",
+      "last_synced_at": "2026-12-29T09:13:20.672694+00:00"
+    },
+    "56493703696659": {
+      "article_id": 56493703696659,
+      "slug": "how-to-display-datadog-dashboards-on-optisigns",
+      "title": "How to Display Datadog Dashboards on OptiSigns",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
+      "updated_at": "2026-12-28T18:18:48Z",
+      "sha256": "144c029cf73fddbfbf7a8fd3064ed0ef05d94123e791d7f9b435e58a19c1ca5c",
+      "chunks": 26,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtodisplaydatadogdashboar-eic6rdmtw84i",
+      "last_synced_at": "2026-12-29T09:13:24.959617+00:00"
+    },
+    "59039625496211": {
+      "article_id": 59039625496211,
+      "slug": "forgot-your-password-or-didn-t-get-the-reset-email",
+      "title": "Forgot Your Password or Didn't Get the Reset Email",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+      "updated_at": "2026-12-28T17:10:52Z",
+      "sha256": "726c14b3c525d1e77c23f0b08c7da03caf768f7933a612b307369d9bcc6108b2",
+      "chunks": 17,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/forgotyourpasswordordidntge-2z1af1gfekhw",
+      "last_synced_at": "2026-12-29T09:13:59.574870+00:00"
+    },
+    "59043693139603": {
+      "article_id": 59043693139603,
+      "slug": "optisigns-plans-and-pricing",
+      "title": "OptiSigns Plans and Pricing",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+      "updated_at": "2026-12-28T20:08:12Z",
+      "sha256": "a3bf36030b55d3e720b5ef76065e73f0e956dedf69d2cacc80575d7e4c7cfc4b",
+      "chunks": 12,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignsplansandpricingmd-z2wfnjl3myoc",
+      "last_synced_at": "2026-12-29T09:13:02.418769+00:00"
+    },
+    "59043702015891": {
+      "article_id": 59043702015891,
+      "slug": "get-a-new-pairing-code-for-your-screen",
+      "title": "Get a New Pairing Code for Your Screen",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+      "updated_at": "2026-12-28T20:24:28Z",
+      "sha256": "e0ce508e4e773290299215472ccc38a18b670a77a7d4698484b767c2947ee5c4",
+      "chunks": 13,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/getanewpairingcodeforyoursc-6grwb7ae8tw9",
+      "last_synced_at": "2026-12-29T09:12:53.710847+00:00"
+    },
+    "59043718910611": {
+      "article_id": 59043718910611,
+      "slug": "mute-a-screen-or-change-its-volume",
+      "title": "Mute a Screen or Change Its Volume",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+      "updated_at": "2026-12-28T20:16:12Z",
+      "sha256": "5225e3d9be8282513f1e93cb388f6e1d3049406ee315a5f4b00459119413f9b2",
+      "chunks": 13,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/muteascreenorchangeitsvolum-msuk871u04ce",
+      "last_synced_at": "2026-12-29T09:12:58.200728+00:00"
     },
     "6091289267475": {
       "article_id": 6091289267475,
