@@ -1,6 +1,6 @@
 {
   "store_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g",
-  "updated_at": "2026-12-29T09:14:27.996129+00:00",
+  "updated_at": "2026-12-30T09:02:29.770308+00:00",
   "article_count": 70,
   "articles": {
     "10159088954387": {
@@ -162,11 +162,11 @@
       "slug": "what-do-i-get-with-an-optisigns-free-plan",
       "title": "What Do I Get With an OptiSigns Free Plan?",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
-      "updated_at": "2026-12-28T17:46:44Z",
-      "sha256": "07bbf5588c8baa587271b5b298c730d600bbfeb9de137d30d0a50c4eb633efd2",
+      "updated_at": "2026-12-29T15:53:40Z",
+      "sha256": "eb9797d5167bfab3a982f3de40a1e051ff2e722e3c3c2b311121c6152bc3e596",
       "chunks": 16,
-      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/whatdoigetwithanoptisignsfr-0ksem0j5662h",
-      "last_synced_at": "2026-12-29T09:13:42.645707+00:00"
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/whatdoigetwithanoptisignsfr-hql7pddqc1cp",
+      "last_synced_at": "2026-12-30T09:02:29.406247+00:00"
     },
     "35577511423635": {
       "article_id": 35577511423635,
