@@ -1,7 +1,7 @@
 {
   "store_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g",
-  "updated_at": "2026-12-30T09:02:29.770308+00:00",
-  "article_count": 70,
+  "updated_at": "2026-12-31T09:00:36.903633+00:00",
+  "article_count": 74,
   "articles": {
     "10159088954387": {
       "article_id": 10159088954387,
@@ -90,6 +90,28 @@
       "chunks": 15,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/optisignsgettingstartedguid-d5xzdtwz1n2y",
       "last_synced_at": "2026-12-29T09:12:22.616916+00:00"
+    },
+    "18988049363859": {
+      "article_id": 18988049363859,
+      "slug": "push-contents-to-your-screens",
+      "title": "Push Contents to your Screens",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens",
+      "updated_at": "2026-12-30T21:36:42Z",
+      "sha256": "c6686d006c5c6af8e1070492da189a0b1a7f04c2ba395127cd754815da031b01",
+      "chunks": 21,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/pushcontentstoyourscreensmd-egp13yrz8yqc",
+      "last_synced_at": "2026-12-31T09:00:32.522901+00:00"
+    },
+    "20062273670163": {
+      "article_id": 20062273670163,
+      "slug": "how-to-control-and-schedule-playlist-items",
+      "title": "How to Control and Schedule Playlist Items",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items",
+      "updated_at": "2026-12-30T21:39:55Z",
+      "sha256": "7b20f6fe8cb3838c180a55346f766421f9b48d3efc17cbaf5b1f4c0e330d03de",
+      "chunks": 16,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtocontrolandscheduleplay-y4hgtz8b0tug",
+      "last_synced_at": "2026-12-31T09:00:28.661290+00:00"
     },
     "20750060900883": {
       "article_id": 20750060900883,
@@ -189,6 +211,17 @@
       "chunks": 2,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtocontactoptisignssuppor-7plg1lccfdg8",
       "last_synced_at": "2026-12-29T09:13:55.554060+00:00"
+    },
+    "360016247974": {
+      "article_id": 360016247974,
+      "slug": "how-to-upload-manage-your-files-assets",
+      "title": "How to Upload & Manage Your Files/ Assets",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/360016247974-How-to-Upload-Manage-Your-Files-Assets",
+      "updated_at": "2026-12-30T21:21:37Z",
+      "sha256": "0a89f55517fc7cb995be6498b9c43bbadc8a850b36e1070caae6ba9778d0b250",
+      "chunks": 23,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/howtouploadmanageyourfilesa-1gy07u7c0xzx",
+      "last_synced_at": "2026-12-31T09:00:36.609891+00:00"
     },
     "360016374813": {
       "article_id": 360016374813,
@@ -728,6 +761,17 @@
       "chunks": 13,
       "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/muteascreenorchangeitsvolum-msuk871u04ce",
       "last_synced_at": "2026-12-29T09:12:58.200728+00:00"
+    },
+    "59128338772755": {
+      "article_id": 59128338772755,
+      "slug": "content-approval-with-revue",
+      "title": "Content Approval with Revue",
+      "html_url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue",
+      "updated_at": "2026-12-30T21:41:27Z",
+      "sha256": "bc69af7df6e4c18ed267a330117cf790706e51588bf0c7d36568af0751a478ad",
+      "chunks": 8,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/contentapprovalwithrevuemd-k2ntznxuzgbw",
+      "last_synced_at": "2026-12-31T09:00:24.609150+00:00"
     },
     "6091289267475": {
       "article_id": 6091289267475,
