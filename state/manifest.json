@@ -1,6 +1,6 @@
 {
   "store_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g",
-  "updated_at": "2026-12-31T09:00:36.903633+00:00",
+  "updated_at": "2027-01-01T09:24:48.292098+00:00",
   "article_count": 74,
   "articles": {
     "10159088954387": {
@@ -448,11 +448,11 @@
       "slug": "remotely-control-and-command-optisigns-devices",
       "title": "Remotely Control and Command OptiSigns Devices",
       "html_url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-      "updated_at": "2026-12-28T22:09:04Z",
-      "sha256": "6dd42cc0abf3c8a76127289b116934ccc7e516a53339ee5ed847f4e532840538",
-      "chunks": 28,
-      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/remotelycontrolandcommandop-t54u8zfr0jlh",
-      "last_synced_at": "2026-12-29T09:12:36.224366+00:00"
+      "updated_at": "2026-12-31T17:36:19Z",
+      "sha256": "b12499bd6edb67844512008db321c6782f4fee7a1fedad6e579dafac3ddf49c1",
+      "chunks": 29,
+      "remote_doc_name": "fileSearchStores/beaconkbstore-w4h9fwa30o4g/documents/remotelycontrolandcommandop-m688z7igjf60",
+      "last_synced_at": "2027-01-01T09:24:47.794046+00:00"
     },
     "360056090593": {
       "article_id": 360056090593,
